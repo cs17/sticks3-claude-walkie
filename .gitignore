@@ -1,0 +1,55 @@
+# Secrets & local environment
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.secret
+secrets.*
+credentials.*
+*token*.json
+
+# AI / editor / tool local state
+.claude/
+.cursor/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+._*
+Thumbs.db
+
+# PlatformIO / ESP32 build artifacts
+firmware/.pio/
+.pio/
+.pioenvs/
+.piolibdeps/
+.clang_complete
+.gcc-flags.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+*.egg-info/
+.pytest_cache/
+
+# Compiled macOS binaries (auto-compiled by hub.py on startup)
+mac-hub/bin/
+
+# Local audio recordings, transcripts, logs, models
+*.wav
+*.pcm
+*.aiff
+*.mp3
+*.m4a
+*.log
+*.bin
+*.onnx
+VOICE_INBOX.md
