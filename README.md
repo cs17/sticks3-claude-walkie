@@ -1,5 +1,7 @@
 # StickS3 Claude Voice Capsule & Auto-Mode Walkie-Talkie (100% BLE Edition)
 
+![StickS3 Claude Walkie](assets/hero.png)
+
 Zero Wi-Fi, zero IP addresses—works seamlessly across **home, office, and cafes** over **Bluetooth Low Energy (BLE)** with ultra-low **250 mAh** battery consumption.
 
 ## Physical Controls on StickS3
